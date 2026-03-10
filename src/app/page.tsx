@@ -49,12 +49,12 @@ export default function Home() {
           </div>
           <span className="font-bold text-lg">AgentFlow</span>
         </div>
-        <div className="flex items-center gap-6">
-          <a href="#features" className="text-sm text-slate-400 hover:text-white transition-colors">Features</a>
-          <a href="#agents" className="text-sm text-slate-400 hover:text-white transition-colors">Agents</a>
+        <div className="flex items-center gap-3 sm:gap-6">
+          <a href="#features" className="hidden sm:block text-sm text-slate-400 hover:text-white transition-colors">Features</a>
+          <a href="#agents" className="hidden sm:block text-sm text-slate-400 hover:text-white transition-colors">Agents</a>
           <Link
             href="/builder"
-            className="text-sm bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2 rounded-lg font-medium transition-colors"
+            className="text-xs sm:text-sm bg-indigo-600 hover:bg-indigo-500 text-white px-3 sm:px-4 py-2 rounded-lg font-medium transition-colors"
           >
             Open Builder →
           </Link>
